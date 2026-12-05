@@ -141,7 +141,7 @@ FinanceDataReader 기반 시세 데이터에는 `@st.cache_data`를 적용하여
 
 ```bash
 # 1. 레포지토리 클론
-git clone https://github.com/battlegroundcallofduty/Lion_1_Streamlit.git
+git clone https://github.com/jeyoung-dev/Lion_1_Streamlit.git
 cd Lion_1_Streamlit
 
 # 2. 패키지 설치
